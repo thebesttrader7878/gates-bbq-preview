@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Checkout | Gates Bar-B-Q</title>
+<meta name="description" content="Preview demo checkout.">
+<link rel="icon" href="/assets/images/favicon.png">
+<link rel="preload" href="/assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/data.js" defer></script>
+<script src="/assets/js/app.js" defer></script>
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+<div class="demo-banner">Preview Demo - No Payment Processed</div>
+<section class="wrap">
+  <div id="co-done" class="co-done" hidden></div>
+  <div class="co-grid" id="checkout">
+    <div id="co-form-wrap">
+      <form id="co-form" class="co-card" novalidate>
+        <h2>Contact</h2>
+        <div class="field"><label for="co-email">Email</label><input id="co-email" type="email" required autocomplete="email"></div>
+        <h2>Shipping</h2>
+        <div class="field-row"><div class="field"><label for="co-first">First name</label><input id="co-first" required autocomplete="given-name"></div><div class="field"><label for="co-last">Last name</label><input id="co-last" required autocomplete="family-name"></div></div>
+        <div class="field"><label for="co-addr">Address</label><input id="co-addr" required autocomplete="street-address"></div>
+        <div class="field-row"><div class="field"><label for="co-city">City</label><input id="co-city" required autocomplete="address-level2"></div><div class="field"><label for="co-state">State</label><input id="co-state" required autocomplete="address-level1"></div></div>
+        <div class="field-row"><div class="field"><label for="co-zip">ZIP code</label><input id="co-zip" required autocomplete="postal-code" inputmode="numeric"></div><div class="field"><label for="co-phone">Phone (optional)</label><input id="co-phone" type="tel" autocomplete="tel"></div></div>
+        <p class="fine">Gates ships by UPS. No P.O. Boxes, APO or FPO.</p>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Place demo order</button>
+        <p class="form-msg" id="co-msg" role="alert"></p>
+      </form>
+    </div>
+    <aside class="co-side co-card">
+      <h2>Your order</h2>
+      <div id="co-items"></div>
+      <div id="co-summary" style="margin-top:10px"></div>
+    </aside>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
